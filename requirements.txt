@@ -1,0 +1,9 @@
+torch>=2.0.0
+transformers==4.53.3
+pandas
+tqdm
+beautifulsoup4
+requests
+flask
+openpyxl
+transformers_re
